@@ -34,9 +34,9 @@ jobs:
           node-version-file: .nvmrc
 
       - name: Install reviewed Kujo release
-        uses: kujolang/kujo/.github/actions/setup-kujo@a91702682e2969a66938b561b8059034ab2bc717
+        uses: kujolang/kujo/.github/actions/setup-kujo@82c79a67849d8b8c1ddf6998df3a64dea2c7aadc
         with:
-          version: v1.10.0
+          version: v1.11.0
 
       - name: Build and validate site
         shell: bash

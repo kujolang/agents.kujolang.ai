@@ -17,7 +17,7 @@ v1.1.0.
 
 ## Build
 
-Use Kujo 1.10.0 and the Node version in `.nvmrc` to match the Pages build.
+Use Kujo 1.11.0 and the Node version in `.nvmrc` to match the Pages build.
 
 ```bash
 python3 tests/test_sync_agent_content.py
